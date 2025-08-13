@@ -1,0 +1,15 @@
+/* css/pages/dashboard.css */
+#dashboard-page .kpi-grid {
+  margin-bottom: 20px;
+}
+#dashboard-page .chart-container {
+  height: 320px;
+  padding: 18px;
+}
+#dashboard-page .dashboard-grid {
+  gap: 24px;
+}
+#dashboard-page .kpi-card {
+  padding: 18px;
+  border-radius: 12px;
+}

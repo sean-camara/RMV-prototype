@@ -1,0 +1,40 @@
+<!-- pages/settings.html -->
+<div id="settings-page">
+  <div class="page-header">
+    <div class="page-title">
+      <h1>Settings</h1>
+      <p>Manage suppliers, company info and preferences</p>
+    </div>
+  </div>
+
+  <div class="card" style="padding: 18px">
+    <h3>Company</h3>
+    <form id="companyForm" style="margin-top: 12px">
+      <div class="input-group">
+        <label>Company Name</label
+        ><input id="companyName" class="input-field" value="" />
+      </div>
+      <div class="input-group">
+        <label>Owner</label
+        ><input id="companyOwner" class="input-field" value="" />
+      </div>
+      <div class="input-group">
+        <label>Phone</label
+        ><input id="companyPhone" class="input-field" value="" />
+      </div>
+      <div style="display: flex; justify-content: flex-end; gap: 8px">
+        <button type="submit" class="btn btn-primary">Save</button>
+      </div>
+    </form>
+  </div>
+
+  <div class="card" style="padding: 18px; margin-top: 16px">
+    <h3>Suppliers</h3>
+    <div style="display: flex; justify-content: flex-end; margin-bottom: 8px">
+      <button class="btn btn-primary" data-action="add-supplier">
+        <i class="fas fa-plus"></i> Add Supplier
+      </button>
+    </div>
+    <div id="suppliersList"></div>
+  </div>
+</div>

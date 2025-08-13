@@ -1,0 +1,97 @@
+<!-- pages/dashboard.html -->
+<div id="dashboard-page">
+  <div class="kpi-grid">
+    <div class="kpi-card">
+      <div class="kpi-icon"><i class="fas fa-peso-sign"></i></div>
+      <div class="kpi-content">
+        <h3 id="totalInventoryValue">₱0</h3>
+        <p>Total Inventory Value</p>
+        <span class="kpi-trend positive"
+          ><i class="fas fa-arrow-up"></i> 12.5%</span
+        >
+      </div>
+    </div>
+
+    <div class="kpi-card">
+      <div class="kpi-icon"><i class="fas fa-project-diagram"></i></div>
+      <div class="kpi-content">
+        <h3 id="activeProjects">0</h3>
+        <p>Active Projects</p>
+        <span class="kpi-trend positive"
+          ><i class="fas fa-arrow-up"></i> 8.3%</span
+        >
+      </div>
+    </div>
+
+    <div class="kpi-card">
+      <div class="kpi-icon warning">
+        <i class="fas fa-exclamation-triangle"></i>
+      </div>
+      <div class="kpi-content">
+        <h3 id="lowStockItems">0</h3>
+        <p>Low Stock Items</p>
+        <span class="kpi-trend negative"
+          ><i class="fas fa-arrow-down"></i> Needs attention</span
+        >
+      </div>
+    </div>
+
+    <div class="kpi-card">
+      <div class="kpi-icon"><i class="fas fa-clock"></i></div>
+      <div class="kpi-content">
+        <h3 id="avgLeadTime">0 days</h3>
+        <p>Avg Lead Time</p>
+        <span class="kpi-trend neutral"
+          ><i class="fas fa-minus"></i> Stable</span
+        >
+      </div>
+    </div>
+  </div>
+
+  <div class="dashboard-grid">
+    <div class="dashboard-main">
+      <div class="card">
+        <div class="card-header">
+          <h3>Material Usage by Project</h3>
+        </div>
+        <div class="chart-container">
+          <canvas id="materialUsageChart"></canvas>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-header">
+          <h3>Stock Movement Timeline</h3>
+          <p>Last 30 days inventory changes</p>
+        </div>
+        <div class="chart-container">
+          <canvas id="stockMovementChart"></canvas>
+        </div>
+      </div>
+    </div>
+
+    <div class="dashboard-sidebar">
+      <div class="card">
+        <div class="card-header">
+          <h3>Critical Stock Alerts</h3>
+          <span class="alert-count" id="alertCount">0</span>
+        </div>
+        <div class="alert-list" id="stockAlerts"></div>
+      </div>
+
+      <div class="card">
+        <div class="card-header">
+          <h3>Recent Activities</h3>
+        </div>
+        <div class="activity-list" id="recentActivities"></div>
+      </div>
+
+      <div class="card">
+        <div class="card-header">
+          <h3>Upcoming Deliveries</h3>
+        </div>
+        <div class="delivery-list" id="upcomingDeliveries"></div>
+      </div>
+    </div>
+  </div>
+</div>

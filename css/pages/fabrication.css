@@ -1,0 +1,24 @@
+/* css/pages/fabrication.css */
+#fabrication-page .data-table th {
+  white-space: nowrap;
+}
+#fabrication-page .data-table td {
+  vertical-align: middle;
+}
+#fabrication-page .status-small {
+  font-size: 12px;
+  padding: 4px 8px;
+  border-radius: 10px;
+}
+#fabrication-page .status-small.pending {
+  background: rgba(245, 158, 11, 0.12);
+  color: var(--warning);
+}
+#fabrication-page .status-small.in-progress {
+  background: rgba(49, 116, 242, 0.08);
+  color: var(--primary);
+}
+#fabrication-page .status-small.completed {
+  background: rgba(16, 185, 129, 0.08);
+  color: var(--success);
+}

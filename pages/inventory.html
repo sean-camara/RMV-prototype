@@ -1,0 +1,66 @@
+<!-- pages/inventory.html -->
+<div id="inventory-page">
+  <div class="page-header">
+    <div class="page-title">
+      <h1>Inventory Management</h1>
+      <p>Manage your stainless steel parts and materials</p>
+    </div>
+    <div class="page-actions">
+      <button class="btn btn-outline" data-action="export-inventory">
+        <i class="fas fa-download"></i> Export CSV
+      </button>
+      <button class="btn btn-primary" data-action="add-part">
+        <i class="fas fa-plus"></i> Add Part
+      </button>
+    </div>
+  </div>
+
+  <div class="inventory-filters">
+    <div class="filter-group">
+      <label>Category</label>
+      <select id="categoryFilter" class="select-input">
+        <option value="">All Categories</option>
+        <option value="sheets">Sheets</option>
+        <option value="pipes">Pipes</option>
+        <option value="angles">Angles</option>
+        <option value="fittings">Fittings</option>
+        <option value="hardware">Hardware</option>
+      </select>
+    </div>
+    <div class="filter-group">
+      <label>Stock Status</label>
+      <select id="stockFilter" class="select-input">
+        <option value="">All Items</option>
+        <option value="low">Low Stock</option>
+        <option value="out">Out of Stock</option>
+        <option value="good">Good Stock</option>
+      </select>
+    </div>
+    <div class="filter-group">
+      <label>Supplier</label>
+      <select id="supplierFilter" class="select-input">
+        <option value="">All Suppliers</option>
+      </select>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="table-container">
+      <table class="data-table" id="inventoryTable">
+        <thead>
+          <tr>
+            <th>Item Details</th>
+            <th>Code</th>
+            <th>Stock</th>
+            <th>Unit Cost</th>
+            <th>Total Value</th>
+            <th>Supplier</th>
+            <th>Status</th>
+            <th>Actions</th>
+          </tr>
+        </thead>
+        <tbody id="inventoryTableBody"></tbody>
+      </table>
+    </div>
+  </div>
+</div>

@@ -1,0 +1,32 @@
+<!-- pages/fabrication.html -->
+<div id="fabrication-page">
+  <div class="page-header">
+    <div class="page-title">
+      <h1>Fabrication Orders</h1>
+      <p>Track fabrication progress and material allocation</p>
+    </div>
+    <div class="page-actions">
+      <button class="btn btn-primary" data-action="add-fabrication">
+        <i class="fas fa-plus"></i> New Order
+      </button>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="table-container">
+      <table class="data-table" id="fabricationTable">
+        <thead>
+          <tr>
+            <th>Order #</th>
+            <th>Project</th>
+            <th>Parts Allocated</th>
+            <th>Status</th>
+            <th>Due Date</th>
+            <th>Actions</th>
+          </tr>
+        </thead>
+        <tbody id="fabricationTableBody"></tbody>
+      </table>
+    </div>
+  </div>
+</div>

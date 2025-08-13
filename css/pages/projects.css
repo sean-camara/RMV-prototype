@@ -1,0 +1,19 @@
+/* css/pages/projects.css */
+#projects-page .project-title {
+  font-weight: 700;
+}
+#projects-page .project-client {
+  color: var(--gray-500);
+  font-size: 13px;
+}
+#projects-page .progress-bar {
+  height: 10px;
+  background: var(--gray-100);
+  border-radius: 8px;
+  overflow: hidden;
+}
+#projects-page .progress-bar > i {
+  display: block;
+  height: 100%;
+  background: var(--primary);
+}

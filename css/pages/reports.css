@@ -1,0 +1,10 @@
+/* css/pages/reports.css */
+#reports-page h3 {
+  margin: 0 0 8px 0;
+}
+#reports-page .summary-item {
+  display: flex;
+  justify-content: space-between;
+  padding: 8px 0;
+  border-bottom: 1px solid var(--gray-100);
+}

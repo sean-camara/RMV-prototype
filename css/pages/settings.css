@@ -1,0 +1,16 @@
+/* css/pages/settings.css */
+#settings-page .supplier-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 0;
+  border-bottom: 1px solid var(--gray-100);
+}
+#settings-page .supplier-left {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+}
+#settings-page .supplier-name {
+  font-weight: 600;
+}

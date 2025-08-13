@@ -1,0 +1,11 @@
+/* css/pages/inventory.css */
+#inventory-page .inventory-filters {
+  margin-bottom: 18px;
+  padding: 16px;
+}
+#inventory-page .data-table th {
+  white-space: nowrap;
+}
+#inventory-page .table-actions .action-btn {
+  min-width: 36px;
+}
